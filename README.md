@@ -1,2 +1,33 @@
-# bunbuns-lab.github.io
-The Bunbun’s Lab games catalogue, privacy information and support.
+# Bunbun’s Lab
+
+A static games catalogue for GitHub Pages, with separate game pages and shared privacy and support pages. There are no build tools, external fonts, third-party scripts or dependencies.
+
+## Public addresses
+
+- https://bunbuns-lab.github.io/
+- https://bunbuns-lab.github.io/privacy.html
+- https://bunbuns-lab.github.io/support.html
+- https://bunbuns-lab.github.io/tube-sorter.html
+- https://bunbuns-lab.github.io/2048.html
+- https://bunbuns-lab.github.io/four-in-a-row.html
+
+Support contact is support.bunbunslab@gmail.com. The tube sorter is a native iOS app in development. Other games are planned. Download links will be added after releases are available.
+
+## Editing and adding games
+
+Edit the relevant HTML page. Add another HTML page and link it from the catalogue. Confirm the actual game data practices before extending the privacy policy to a new game. The policy currently covers Bunbun’s Rainbow Lab, website hosting and voluntary support email.
+
+GitHub Pages publishes from the main branch root. Keep this repository limited to public website content. Store Xcode projects separately.
+
+## App Store pages
+
+Apple policy and support requirements were checked on 5 December 2026. The policy describes local data, uses, deletion and backups, the absence of app tracking and third-party SDKs, support email and website hosting. The app must also include an accessible privacy policy link and an easy way to contact support before submission. The pages do not imply Apple approval or organisation account verification.
+
+Relevant official sources
+
+- https://developer.apple.com/app-store/review/guidelines/ (1.5 and 5.1.1)
+- https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/
+- https://developer.apple.com/app-store/app-privacy-details/
+- https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection
+
+GitHub Pages logs visitor IP addresses for security. The website only stores the visitor’s selected appearance in localStorage. It includes no analytics or advertising scripts.
