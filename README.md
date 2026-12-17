@@ -13,7 +13,7 @@ A static games catalogue for GitHub Pages, with separate game pages and shared p
 - https://bunbuns-lab.github.io/2048.html
 - https://bunbuns-lab.github.io/four-in-a-row.html
 
-Support contact is support.bunbunslab@gmail.com. The tube sorter is a native iOS app in development. Bunbun’s Sudoku is also in development. Other games are planned. Download links will be added after releases are available.
+Support contact is support.bunbunslab@gmail.com. Bunbun’s Rainbow Lab (tube-sorting puzzle) and Bunbun’s Sudoku (animal and number Sudoku) are native iPhone and iPad games. Other games are planned. Show Coming soon until each release is publicly available. Then replace its badge with Download on the App Store linked to its verified product URL. Use the exact game names in all public headings; keep existing page paths to preserve support links.
 
 ## Editing and adding games
 
