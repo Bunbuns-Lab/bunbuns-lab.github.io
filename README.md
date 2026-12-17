@@ -8,14 +8,16 @@ A static games catalogue for GitHub Pages, with separate game pages and shared p
 - https://bunbuns-lab.github.io/privacy.html
 - https://bunbuns-lab.github.io/support.html
 - https://bunbuns-lab.github.io/tube-sorter.html
+- https://bunbuns-lab.github.io/sudoku.html
+- https://bunbuns-lab.github.io/sudoku-support.html
 - https://bunbuns-lab.github.io/2048.html
 - https://bunbuns-lab.github.io/four-in-a-row.html
 
-Support contact is support.bunbunslab@gmail.com. The tube sorter is a native iOS app in development. Other games are planned. Download links will be added after releases are available.
+Support contact is support.bunbunslab@gmail.com. The tube sorter is a native iOS app in development. Bunbun’s Sudoku is also in development. Other games are planned. Download links will be added after releases are available.
 
 ## Editing and adding games
 
-Edit the relevant HTML page. Add another HTML page and link it from the catalogue. Confirm the actual game data practices before extending the privacy policy to a new game. The policy currently covers Bunbun’s Rainbow Lab, website hosting and voluntary support email.
+Edit the relevant HTML page. Add another HTML page and link it from the catalogue. Confirm the actual game data practices before extending the privacy policy to a new game. The policy currently covers Bunbun’s Rainbow Lab, Bunbun’s Sudoku, website hosting and voluntary support email.
 
 GitHub Pages publishes from the main branch root. Keep this repository limited to public website content. Store Xcode projects separately.
 
@@ -31,3 +33,8 @@ Relevant official sources
 - https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection
 
 GitHub Pages logs visitor IP addresses for security. The website only stores the visitor’s selected appearance in localStorage. It includes no analytics or advertising scripts.
+
+
+## Sudoku update: 17 December 2026
+
+Added the Sudoku catalogue entry, product page, complete help and privacy section. This site contains public support information only, never player saves or private submission contacts. Sudoku uses local profiles and optional clipboard puzzle codes without player identifiers. Counter styles: Animals, Numbers and Colour + number. No colour-only mode. Game source is held separately.
