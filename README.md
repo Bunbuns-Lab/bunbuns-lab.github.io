@@ -38,3 +38,7 @@ GitHub Pages logs visitor IP addresses for security. The website only stores the
 ## Sudoku update: 17 December 2026
 
 Added the Sudoku catalogue entry, product page, complete help and privacy section. This site contains public support information only, never player saves or private submission contacts. Sudoku uses local profiles and optional clipboard puzzle codes without player identifiers. Counter styles: Animals, Numbers and Colour + number. No colour-only mode. Game source is held separately.
+
+## Release status
+
+Bunbun’s Rainbow Lab is published: https://apps.apple.com/app/id6843481039 (Tawfique Hasan, org.bunbun.rainbowlab). Keep its App Store download links visible. Bunbun’s Sudoku is coming soon until its own release. Never apply one release status to all games.
