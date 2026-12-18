@@ -42,3 +42,8 @@ Added the Sudoku catalogue entry, product page, complete help and privacy sectio
 ## Release status
 
 Bunbun’s Rainbow Lab is published: https://apps.apple.com/app/id6843481039 (Tawfique Hasan, org.bunbun.rainbowlab). Keep its App Store download links visible. Bunbun’s Sudoku is coming soon until its own release. Never apply one release status to all games.
+
+
+## Sudoku for Mac: 18 December 2026
+
+Bunbun’s Sudoku also has a native Mac app on the same App Store listing (Universal Purchase, bundle ID com.bunbunslab.animalsudoku). sudoku.html#mac describes the Mac version; sudoku-support.html#mac is the Mac support section (mouse, trackpad, keyboard, menu bar); privacy.html#sudoku covers Mac local storage. Sudoku stays Coming soon on all platforms until release.
